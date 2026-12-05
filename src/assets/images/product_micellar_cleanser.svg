@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F2F8FB"/>
+  <ellipse cx="200" cy="340" rx="88" ry="14" fill="#D5E7F0"/>
+  <!-- Bottle body -->
+  <rect x="135" y="130" width="130" height="202" rx="28" fill="#E3F4FC" stroke="#9EC6DA" stroke-width="3"/>
+  <rect x="148" y="146" width="16" height="168" rx="8" fill="#FFFFFF" fill-opacity="0.65"/>
+  <!-- Inner liquid wave -->
+  <path d="M137 210 C165 198, 235 222, 263 208 L263 306 C263 320, 251 330, 237 330 L163 330 C149 330, 137 320, 137 306 Z" fill="#BDE6F8" fill-opacity="0.7"/>
+  <!-- Label -->
+  <rect x="155" y="185" width="90" height="96" rx="12" fill="#FFFFFF" stroke="#D1E4EE" stroke-width="2"/>
+  <text x="200" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#16181D" letter-spacing="2">EL</text>
+  <line x1="175" y1="230" x2="225" y2="230" stroke="#0C6E94" stroke-width="2" stroke-linecap="round"/>
+  <text x="200" y="252" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="600" fill="#5B6675" letter-spacing="1">MICELLAR</text>
+  <text x="200" y="266" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#7B8794">400 ML</text>
+  <!-- Neck & Flip Cap -->
+  <rect x="176" y="108" width="48" height="24" rx="6" fill="#CBDCE6"/>
+  <path d="M168 74 C168 65, 175 58, 184 58 L216 58 C225 58, 232 65, 232 74 L232 110 L168 110 Z" fill="#16181D"/>
+  <rect x="176" y="68" width="48" height="8" rx="4" fill="#323741"/>
+</svg>

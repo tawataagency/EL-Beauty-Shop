@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F8F6F2"/>
+  <ellipse cx="200" cy="342" rx="84" ry="13" fill="#E6DFD3"/>
+  <!-- Amber Glass Bottle -->
+  <rect x="142" y="138" width="116" height="192" rx="22" fill="#D98A4E" stroke="#B66B33" stroke-width="3"/>
+  <rect x="154" y="154" width="14" height="160" rx="7" fill="#F3B882" fill-opacity="0.55"/>
+  <!-- Label -->
+  <rect x="154" y="182" width="92" height="108" rx="10" fill="#FFFDF9"/>
+  <text x="200" y="212" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#16181D" letter-spacing="2">EL</text>
+  <circle cx="200" cy="232" r="10" fill="#FCE7D2" stroke="#D98A4E" stroke-width="2"/>
+  <text x="200" y="236" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#B66B33">C</text>
+  <text x="200" y="262" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#5B6675" letter-spacing="1">GLOW TONER</text>
+  <text x="200" y="276" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#8B95A1">150 ML</text>
+  <!-- Neck & Cap -->
+  <rect x="178" y="114" width="44" height="26" rx="5" fill="#C79263"/>
+  <rect x="168" y="72" width="64" height="44" rx="10" fill="#16181D"/>
+  <rect x="168" y="106" width="64" height="8" fill="#C7D2DE"/>
+</svg>

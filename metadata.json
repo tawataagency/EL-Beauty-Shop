@@ -1,0 +1,8 @@
+{
+  "name": "ال بیوتی شاپ",
+  "description": "پیش‌نمایش فروشگاه اینترنتی ال بیوتی شاپ—فروش آنلاین انواع محصولات آرایشی، بهداشتی و مراقبت از پوست، با تمرکز بر زیبایی، سلامت پوست، روتین‌های پوستی و مراقبت فردی",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

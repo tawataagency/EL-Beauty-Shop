@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#EEF6FB"/>
+  <ellipse cx="200" cy="344" rx="102" ry="12" fill="#CEE2EE"/>
+  <!-- Sheet Mask Pouch -->
+  <rect x="108" y="68" width="184" height="258" rx="18" fill="#FFFFFF" stroke="#A6CEE3" stroke-width="3"/>
+  <rect x="118" y="78" width="164" height="238" rx="12" fill="#D4EFFB" fill-opacity="0.48"/>
+  <!-- Top tear notches -->
+  <path d="M108 100 L118 105 L108 110 M292 100 L282 105 L292 110" stroke="#9EC6DA" stroke-width="2.5" fill="none"/>
+  <!-- Minimalist Droplet Icon -->
+  <path d="M200 124 C200 124, 226 156, 226 176 C226 190.4, 214.4 202, 200 202 C185.6 202, 174 190.4, 174 176 C174 156, 200 124, 200 124 Z" fill="#0C6E94" fill-opacity="0.16" stroke="#0C6E94" stroke-width="3"/>
+  <text x="200" y="238" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#16181D" letter-spacing="2">EL BEAUTY</text>
+  <text x="200" y="260" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C6E94" letter-spacing="1.5">HYDROGEL MASK</text>
+  <text x="200" y="282" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6675">B5 + HYALURONIC</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F4F7FA"/>
+  <ellipse cx="205" cy="344" rx="115" ry="13" fill="#DCE5EE"/>
+  <!-- Powder Brush -->
+  <g transform="rotate(-12 135 215)">
+    <rect x="125" y="190" width="20" height="145" rx="8" fill="#16181D"/>
+    <rect x="123" y="148" width="24" height="44" rx="3" fill="#CBD5E1"/>
+    <path d="M110 148 C102 105, 118 72, 135 72 C152 72, 168 105, 160 148 Z" fill="#D8A79B"/>
+    <path d="M115 110 C123 86, 147 86, 155 110 L160 148 H110 Z" fill="#8C5E54" fill-opacity="0.45"/>
+  </g>
+  <!-- Foundation/Blush Brush -->
+  <g transform="rotate(4 205 210)">
+    <rect x="197" y="196" width="16" height="136" rx="7" fill="#0C6E94"/>
+    <rect x="195" y="156" width="20" height="42" rx="3" fill="#E2E8F0"/>
+    <path d="M188 156 C183 120, 194 94, 205 94 C216 94, 227 120, 222 156 Z" fill="#E6BFB4"/>
+  </g>
+  <!-- Blending Sponge -->
+  <path d="M276 232 C292 232, 314 274, 314 298 C314 322, 297 336, 276 336 C255 336, 238 322, 238 298 C238 274, 260 232, 276 232 Z" fill="#D8887A"/>
+  <path d="M268 248 C258 268, 250 288, 254 306" stroke="#EEB7AD" stroke-width="4" stroke-linecap="round"/>
+</svg>

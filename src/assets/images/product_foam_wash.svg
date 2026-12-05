@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F2F8FB"/>
+  <ellipse cx="200" cy="344" rx="86" ry="13" fill="#D5E7F0"/>
+  <!-- Foaming Pump Bottle -->
+  <rect x="138" y="156" width="124" height="176" rx="26" fill="#FFFFFF" stroke="#BBD6E6" stroke-width="3"/>
+  <rect x="138" y="262" width="124" height="70" rx="22" fill="#D4EFFB"/>
+  <!-- Label -->
+  <text x="200" y="206" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#16181D" letter-spacing="2">EL</text>
+  <text x="200" y="226" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#0C6E94" letter-spacing="1.5">AMINO FOAM</text>
+  <text x="200" y="242" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#5B6675">GENTLE CLEANSER</text>
+  <!-- Pump Collar -->
+  <rect x="170" y="120" width="60" height="36" rx="8" fill="#16181D"/>
+  <rect x="188" y="96" width="24" height="24" fill="#CBD5E1"/>
+  <!-- Pump Head -->
+  <path d="M168 74 C168 66, 174 62, 182 62 L238 62 C246 62, 252 67, 252 74 L252 84 L216 84 L216 98 L168 98 Z" fill="#FFFFFF" stroke="#9EC6DA" stroke-width="2.5"/>
+  <!-- Foam Puff Accent -->
+  <circle cx="272" cy="108" r="14" fill="#FFFFFF" stroke="#CBE5F2" stroke-width="2"/>
+  <circle cx="288" cy="116" r="10" fill="#FFFFFF" stroke="#CBE5F2" stroke-width="2"/>
+</svg>
